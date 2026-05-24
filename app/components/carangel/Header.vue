@@ -4,17 +4,7 @@
 
       <!-- Logo -->
       <a href="#inicio" class="flex items-center gap-3 group" @click.prevent="scrollTo('inicio')">
-        <div class="relative w-10 h-10 bg-gradient-to-tr from-[#00c572] to-[#00b0ff] rounded-xl flex items-center justify-center shadow-[0_4px_15px_rgba(0,197,114,0.3)] group-hover:shadow-[0_6px_20px_rgba(0,197,114,0.4)] transition-all duration-300">
-          <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-          </svg>
-        </div>
-        <div class="flex flex-col leading-none">
-          <span class="text-xl font-extrabold text-slate-900 tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
-            CAR<span class="text-[#00c572]">ANGEL</span>
-          </span>
-          <span class="text-[9px] text-slate-400 font-bold uppercase tracking-[0.2em] mt-1">SaaS Automotivo</span>
-        </div>
+        <img src="/logo.png" alt="Car Angel Logo" class="h-14 w-auto" />
       </a>
 
       <!-- Nav desktop -->

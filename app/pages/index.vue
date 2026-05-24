@@ -24,7 +24,7 @@
           <div class="flex flex-col items-center text-center max-w-4xl mx-auto animate-fade-up">
             <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-semibold text-slate-700 mb-8 shadow-sm">
               <span class="w-2 h-2 rounded-full bg-[#00c572] animate-pulse" />
-              Versão 2.0 já disponível
+              Versão já disponível
             </div>
             
             <h1 style="font-family: 'Plus Jakarta Sans', sans-serif;" class="text-5xl md:text-7xl font-extrabold text-slate-900 leading-tight mb-6 tracking-tight">
@@ -47,62 +47,15 @@
             <div class="flex items-center gap-6 opacity-60">
               <p class="text-xs font-semibold uppercase tracking-wider text-slate-800">Disponível em</p>
               <div class="flex gap-4 text-slate-800">
-                <!-- Apple icon placeholder -->
-                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.78 1.18-.19 2.31-.88 3.5-.84 1.54.06 2.75.64 3.49 1.69-2.91 1.77-2.4 5.37.49 6.54-.7 1.83-1.63 3.65-2.56 4.8zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
                 <!-- Play icon placeholder -->
                 <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M5 21.34L19.5 12 5 2.66v18.68zm2-14.4l8.36 5.06L7 17.06V6.94z"/></svg>
               </div>
             </div>
           </div>
 
-          <!-- Abstract Dashboard Mockup -->
-          <div class="mt-20 relative mx-auto max-w-5xl rounded-2xl overflow-hidden border border-slate-200 shadow-[0_20px_50px_rgba(0,0,0,0.1)] bg-white animate-fade-in aspect-video">
-            <!-- Header bar -->
-            <div class="h-12 border-b border-slate-100 flex items-center px-4 gap-2 bg-slate-50">
-              <div class="w-3 h-3 rounded-full bg-red-400" />
-              <div class="w-3 h-3 rounded-full bg-amber-400" />
-              <div class="w-3 h-3 rounded-full bg-emerald-400" />
-            </div>
-            <!-- Mock Content -->
-            <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-6 h-full">
-              <!-- Sidebar/Stats -->
-              <div class="col-span-1 flex flex-col gap-4">
-                <div class="h-32 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-center p-6 shadow-sm">
-                  <p class="text-slate-500 text-sm mb-2 font-medium">Saúde do Veículo</p>
-                  <p class="text-[#00c572] text-4xl font-bold">98%</p>
-                </div>
-                <div class="flex-1 bg-slate-50 rounded-xl border border-slate-100 p-6 shadow-sm">
-                  <div class="w-full h-4 bg-slate-200 rounded-full mb-4" />
-                  <div class="w-2/3 h-4 bg-slate-200 rounded-full mb-4" />
-                  <div class="w-4/5 h-4 bg-slate-200 rounded-full" />
-                </div>
-              </div>
-              <!-- Main Chart -->
-              <div class="col-span-2 bg-slate-50 rounded-xl border border-slate-100 p-6 relative overflow-hidden shadow-sm">
-                <p class="text-slate-500 text-sm mb-6 font-medium">Próximas Manutenções</p>
-                <div class="flex flex-col gap-4">
-                  <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-[#00c572]/30 shadow-sm">
-                    <div class="w-10 h-10 rounded-full bg-[#00c572]/10 flex items-center justify-center text-[#00c572]">
-                      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" /></svg>
-                    </div>
-                    <div class="flex-1">
-                      <p class="text-slate-900 font-semibold">Troca de Óleo</p>
-                      <p class="text-xs text-slate-500 font-medium">Faltam 500km</p>
-                    </div>
-                  </div>
-                  <div class="flex items-center gap-4 bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
-                    <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
-                      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
-                    </div>
-                    <div class="flex-1">
-                      <p class="text-slate-900 font-semibold">Revisão de Freios</p>
-                      <p class="text-xs text-slate-500 font-medium">Em 2 meses</p>
-                    </div>
-                  </div>
-                </div>
-                <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-slate-50 to-transparent pointer-events-none" />
-              </div>
-            </div>
+          <!-- Hero App Image -->
+          <div class="mt-20 relative mx-auto max-w-5xl rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.1)] animate-fade-in flex justify-center">
+            <img src="https://placehold.co/600x800/00c572/white/png?text=Imagem+do+App" alt="Aplicativo Car Angel" class="w-full max-w-[400px] md:max-w-[600px] h-auto object-cover rounded-2xl border border-slate-200" />
           </div>
         </div>
       </section>
@@ -114,6 +67,9 @@
             <h2 style="font-family: 'Plus Jakarta Sans', sans-serif;" class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">
               Por que escolher o <span class="text-[#00c572]">CAR ANGEL</span>?
             </h2>
+            <p class="text-xl md:text-2xl font-bold text-slate-700 mt-4 uppercase tracking-wide">
+              CAR ANGEL VALORIZA SEU VEÍCULO EM ATÉ 15%
+            </p>
           </div>
           
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

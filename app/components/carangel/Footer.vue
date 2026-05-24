@@ -9,14 +9,7 @@
         <!-- Brand -->
         <div class="lg:col-span-1 flex flex-col gap-6">
           <div class="flex items-center gap-3">
-            <div class="w-8 h-8 bg-gradient-to-tr from-[#00c572] to-[#00b0ff] rounded-lg flex items-center justify-center shadow-sm">
-              <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-              </svg>
-            </div>
-            <span class="text-xl font-extrabold text-slate-900 tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
-              CAR<span class="text-[#00c572]">ANGEL</span>
-            </span>
+            <img src="/logo.png" alt="Car Angel Logo" class="h-20 w-auto" />
           </div>
           <p class="text-sm leading-relaxed font-medium">
             O seu assistente de manutenção veicular que trabalha 24/7 para garantir que seu veículo esteja sempre em perfeitas condições.
@@ -50,7 +43,7 @@
             <li class="flex items-center gap-3">
               <span class="text-[#00c572] w-5 h-5">
                 <svg fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.069-3.769-6.665-6.665l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
-              </span> (31) 9175-7825
+              </span> (31) 99175-7825
             </li>
             <li class="flex items-center gap-3">
               <span class="text-[#00c572] w-5 h-5">
